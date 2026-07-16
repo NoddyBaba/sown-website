@@ -1,4 +1,4 @@
-import { useState } from 'react';
+﻿import { useState } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { HeartHandshake, Gift, GraduationCap, Briefcase, X } from 'lucide-react';
 import { Link } from 'react-router-dom';
@@ -20,7 +20,7 @@ export default function GetInvolved() {
     const encodedSubject = encodeURIComponent(subject);
     const encodedBody = encodeURIComponent(`Name: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`);
     
-    window.location.href = `mailto:info@sown.org?subject=${encodedSubject}&body=${encodedBody}`;
+    window.location.href = `mailto:sowncareerdevelopmentnetwork@gmail.com?subject=${encodedSubject}&body=${encodedBody}`;
     
     setActiveModal(null);
     setFormData({ name: '', email: '', message: '' });

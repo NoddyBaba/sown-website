@@ -1,4 +1,4 @@
-import { Helmet } from 'react-helmet-async';
+﻿import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 
 export default function PrivacyPolicy() {
@@ -30,7 +30,7 @@ export default function PrivacyPolicy() {
             <p>We only share information with your consent, to comply with laws, to provide you with services, to protect your rights, or to fulfill business obligations. We do not sell your personal information to third parties.</p>
 
             <h2 className="text-2xl font-semibold text-slate-800 mt-8 mb-4">4. Contact Us</h2>
-            <p>If you have questions or comments about this notice, you may email us at <strong>info@sown.org</strong> or by post to:</p>
+            <p>If you have questions or comments about this notice, you may email us at <strong>sowncareerdevelopmentnetwork@gmail.com</strong> or by post to:</p>
             <p>School Over What Next (SOWN)<br/>77 Owerri Road, Enugu, Enugu Nigeria</p>
           </div>
           

@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+﻿import { useState, useEffect } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { ArrowRight, Code, Briefcase, Sparkles, X } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
@@ -70,7 +70,7 @@ export default function Programs() {
     const encodedSubject = encodeURIComponent(subject);
     const encodedBody = encodeURIComponent(`Application for: ${selectedProgram.title}\n\nName: ${formData.name}\nEmail: ${formData.email}\nPhone: ${formData.phone}\n\nWhy do you want to join this program?\n${formData.reason}`);
     
-    window.location.href = `mailto:info@sown.org?subject=${encodedSubject}&body=${encodedBody}`;
+    window.location.href = `mailto:sowncareerdevelopmentnetwork@gmail.com?subject=${encodedSubject}&body=${encodedBody}`;
     
     setActiveModal(null);
     setFormData({ name: '', email: '', phone: '', reason: '' });

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+﻿import { useState } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Mail, Phone, MapPin, ChevronDown, ChevronUp } from 'lucide-react';
 
@@ -10,7 +10,7 @@ export default function Contact() {
     e.preventDefault();
     const encodedSubject = encodeURIComponent(formData.subject);
     const encodedBody = encodeURIComponent(`Name: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`);
-    window.location.href = `mailto:info@sown.org?subject=${encodedSubject}&body=${encodedBody}`;
+    window.location.href = `mailto:sowncareerdevelopmentnetwork@gmail.com?subject=${encodedSubject}&body=${encodedBody}`;
   };
 
   const faqs = [
@@ -128,7 +128,7 @@ export default function Contact() {
                     </div>
                     <div>
                       <p className="font-medium">Email</p>
-                      <a href="mailto:info@sown.org" className="text-slate-600 hover:text-sown-green">info@sown.org</a>
+                      <a href="mailto:sowncareerdevelopmentnetwork@gmail.com" className="text-slate-600 hover:text-sown-green">sowncareerdevelopmentnetwork@gmail.com</a>
                     </div>
                   </div>
                   <div className="flex items-start">

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+﻿import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Mail } from 'lucide-react';
 import sownLogo from '../assets/sown-logo.jpg';
@@ -11,7 +11,7 @@ export default function Footer() {
     if (!email) return;
     const subject = encodeURIComponent("New Newsletter Subscription Request");
     const body = encodeURIComponent(`Please add the following email to the newsletter subscription list:\n\nEmail: ${email}`);
-    window.location.href = `mailto:info@sown.org?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:sowncareerdevelopmentnetwork@gmail.com?subject=${subject}&body=${body}`;
     setEmail('');
   };
 

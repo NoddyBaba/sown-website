@@ -1,4 +1,4 @@
-import { useState } from 'react';
+﻿import { useState } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Target, Heart, Lightbulb, Users, X, Mail } from 'lucide-react';
 import { motion } from 'framer-motion';
@@ -22,7 +22,7 @@ export default function About() {
     const encodedSubject = encodeURIComponent(subject);
     const encodedBody = encodeURIComponent(`Name: ${formData.name}\nEmail: ${formData.email}\nTarget Person: ${contactPerson}\n\nMessage:\n${formData.message}`);
     
-    window.location.href = `mailto:info@sown.org?subject=${encodedSubject}&body=${encodedBody}`;
+    window.location.href = `mailto:sowncareerdevelopmentnetwork@gmail.com?subject=${encodedSubject}&body=${encodedBody}`;
     
     setContactPerson(null);
     setFormData({ name: '', email: '', message: '' });
@@ -98,10 +98,10 @@ export default function About() {
                     "Welcome to SOWN Digital Bridge. As an educator and life coach for many years, my greatest passion has always been watching young people discover their power. Yet, I have also seen a recurring and daunting challenge: the gap that exists between the classroom and the real-world job market. SOWN was born from a simple, urgent question our students face every day: 'School is over... what next?'
                   </p>
                   <p>
-                    We believe that in this digital age, technology is the great equalizer, and mastery of it is the new language of leadership. We are here to ensure that your answer to that question is one of opportunity, not uncertainty. By providing high-demand digital training and strategic mentorship—with a special heart for empowering young women—we are building a generation of self-reliant innovators.
+                    We believe that in this digital age, technology is the great equalizer, and mastery of it is the new language of leadership. We are here to ensure that your answer to that question is one of opportunity, not uncertainty. By providing high-demand digital training and strategic mentorshipâ€”with a special heart for empowering young womenâ€”we are building a generation of self-reliant innovators.
                   </p>
                   <p>
-                    We aren't just building careers; we are fostering a movement of inclusive growth that will drive sustainable development in Nigeria and beyond. Whether you are a student seeking a path, a graduate looking for an edge, or a volunteer ready to give back, you have a place here. Let’s cross that bridge together and build a greater tomorrow."
+                    We aren't just building careers; we are fostering a movement of inclusive growth that will drive sustainable development in Nigeria and beyond. Whether you are a student seeking a path, a graduate looking for an edge, or a volunteer ready to give back, you have a place here. Letâ€™s cross that bridge together and build a greater tomorrow."
                   </p>
                 </div>
               </div>

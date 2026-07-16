@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+﻿import { Link } from 'react-router-dom';
 import { ArrowRight, Sparkles, Code, Briefcase, Target } from 'lucide-react';
 import { Helmet } from 'react-helmet-async';
 import heroImage from '../assets/hero-image.jpg';

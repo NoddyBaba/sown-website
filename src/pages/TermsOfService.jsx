@@ -1,4 +1,4 @@
-import { Helmet } from 'react-helmet-async';
+﻿import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 
 export default function TermsOfService() {
@@ -30,7 +30,7 @@ export default function TermsOfService() {
             <p>To the maximum extent permitted by applicable law, we exclude all representations, warranties and conditions relating to our website and the use of this website. Nothing in this disclaimer will limit or exclude our or your liability for death or personal injury, fraud or fraudulent misrepresentation.</p>
 
             <h2 className="text-2xl font-semibold text-slate-800 mt-8 mb-4">6. Contact Us</h2>
-            <p>If you have any questions about our Terms of Service, please contact us at <strong>info@sown.org</strong>.</p>
+            <p>If you have any questions about our Terms of Service, please contact us at <strong>sowncareerdevelopmentnetwork@gmail.com</strong>.</p>
           </div>
           
           <div className="mt-12 pt-8 border-t border-slate-100 text-center">
