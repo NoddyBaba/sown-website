@@ -1,7 +1,8 @@
-﻿import { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Quote } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
+import VideoShowcase from '../components/VideoShowcase';
 
 // Import all media dynamically using Vite's import.meta.glob
 const testimonialImages = import.meta.glob('../assets/get-involved/impact-testimonials/*.{jpg,jpeg,png}', { eager: true, query: '?url', import: 'default' });
@@ -102,6 +103,9 @@ export default function Blog() {
           </p>
         </div>
       </section>
+
+      {/* New Event Video Showcase */}
+      <VideoShowcase />
 
       {/* Unified Impact / Testimonials Carousel Section */}
       {allTestimonials.length > 0 && (
